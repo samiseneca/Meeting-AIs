@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020617;
+  --foreground: #f1f5f9;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* Clean dark theme overrides for React Flow */
+.react-flow__controls button {
+  background: #1e293b !important;
+  color: #e2e8f0 !important;
+  border-color: #334155 !important;
+}
+.react-flow__controls button:hover {
+  background: #334155 !important;
+}
+.react-flow__minimap {
+  background: #0f172a !important;
+  border: 1px solid #334155;
+  border-radius: 0.5rem;
+}
